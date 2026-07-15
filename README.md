@@ -2,6 +2,8 @@
 
 **A benchmark protocol and metric for adversarial memory-poison *recovery* in LLM agents.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21379140.svg)](https://doi.org/10.5281/zenodo.21379140)
+
 > Status: **concept / protocol (v0.1)** — reference implementation forthcoming.
 
 Research on LLM-agent memory poisoning has concentrated on the *attack* and *prevention* stages —

@@ -116,7 +116,7 @@ metric formulation.
 ## How to cite
 
 Munirathinam, T. (2026). *PurgeBench: A Protocol and Metric for Adversarial Memory-Poison Recovery
-in LLM Agents* (v0.1) [Concept note]. Zenodo. https://doi.org/_[DOI assigned on publish]_
+in LLM Agents* (v0.1) [Concept note]. Zenodo. https://doi.org/10.5281/zenodo.21379140
 
 ## References (indicative)
 

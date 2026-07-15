@@ -8,6 +8,11 @@ authors:
     # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- add your ORCID here
 version: 0.1.0
 date-released: "2026-07-13"
+doi: 10.5281/zenodo.21379140
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21379141
+    description: "This version (v0.1)"
 license: Apache-2.0
 keywords:
   - LLM agents
