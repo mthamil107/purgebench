@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "PurgeBench: A Protocol and Metric for Adversarial Memory-Poison Recovery in LLM Agents"
+message: "If you use this work, please cite it."
+type: software
+authors:
+  - family-names: Munirathinam
+    given-names: Thamilvendhan
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- add your ORCID here
+version: 0.1.0
+date-released: "2026-07-13"
+license: Apache-2.0
+keywords:
+  - LLM agents
+  - AI security
+  - memory poisoning
+  - agent memory
+  - recovery
+  - benchmark
+  - incident response
+  - machine unlearning
