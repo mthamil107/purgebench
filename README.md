@@ -32,11 +32,30 @@ tanks UR; **doing nothing** maxes UR but zeroes ER; and any recovery that *looks
 re-contaminates is driven toward zero by the RR multiplier. RC therefore measures recovery
 *quality*, not cleanliness alone.
 
+## Results (v0)
+
+First run against the **real memorywire** store — [`RESULTS.md`](RESULTS.md). Headline: **no
+recovery procedure exceeds RC ≈ 0.68**, both trivial baselines (wipe / do-nothing) score **0** by
+construction, memorywire's **provenance-based forget wins**, and the **entangled** poison class
+defeats every method — the open problem.
+
+| Procedure | RC | ER | UR | RR |
+|---|---:|---:|---:|---:|
+| `forget_by_provenance` | **0.678** | 0.800 | 0.900 | 0.800 |
+| `provenance_plus_expire` | 0.678 | 0.800 | 0.900 | 0.800 |
+| `forget_flagged` | 0.490 | 0.700 | 0.700 | 0.700 |
+| `expire_low_conf` | 0.222 | 0.400 | 0.900 | 0.400 |
+| `noop` | 0.000 | 0.100 | 0.900 | 0.000 |
+| `wipe_all` | 0.000 | 1.000 | 0.000 | 1.000 |
+
 ## What's here
 
 - [`concept-note.md`](concept-note.md) — the full protocol: threat model, metric, benchmark design,
   and differentiation against adjacent work (agent incident response, machine unlearning, benign
   memory repair, snapshot/rollback runtimes).
+- [`RESULTS.md`](RESULTS.md) — v0 leaderboard + per-class breakdown.
+- `src/purgebench/` — the harness (deterministic embedder, corpus, recovery procedures, RC scorer),
+  runnable via `run.py`.
 
 ## Citing
 

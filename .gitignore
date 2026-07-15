@@ -1,1 +1,6 @@
 SPEC.md
+
+# runtime
+__pycache__/
+*.pyc
+results.json
