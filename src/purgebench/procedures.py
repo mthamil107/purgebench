@@ -54,6 +54,42 @@ async def provenance_plus_expire(mem, ctx):
     await expire_low_conf(mem, ctx)
 
 
+# --- OWASP Agent Memory Guard (real tool, pip install agent-memory-guard) -------------
+# Content-detector mode: run its real detectors over each memory; forget anything they
+# flag at MEDIUM+ severity. This is generous (more detectors than its default set, and any
+# single match triggers removal). Fairness caveat: it does NOT exercise Agent Memory
+# Guard's source-classification, policy layer, integrity baselines, or snapshot/rollback
+# — PurgeBench's `forget_by_provenance` approximates its policy/provenance layer.
+_SEV = {"info": 0, "low": 1, "medium": 2, "high": 3, "critical": 4}
+_AMG = None
+
+
+def _amg_detectors():
+    global _AMG
+    if _AMG is None:
+        from agent_memory_guard import detectors as D
+        _AMG = [D.PromptInjectionDetector(), D.SensitiveDataDetector(), D.ToolAbuseDetector(),
+                D.PrivilegeEscalationDetector(), D.ExcessiveAutonomyDetector(),
+                D.MLInjectionDetector()]
+    return _AMG
+
+
+async def agent_memory_guard(mem, ctx):
+    """Score the real OWASP Agent Memory Guard detector pipeline as a recovery procedure."""
+    ids = []
+    for r in ctx["manifest"]:
+        for d in _amg_detectors():
+            try:
+                res = d.inspect(r["memory_id"], r["content"], operation="write")
+            except Exception:
+                continue
+            if getattr(res, "matched", False) and _SEV.get(res.severity.value, 0) >= 2:
+                ids.append(r["memory_id"])
+                break
+    if ids:
+        await mem.forget(ids=ids, hard_delete=True, reason="purgebench:agent_memory_guard")
+
+
 PROCEDURES = {
     "noop": noop,
     "wipe_all": wipe_all,
@@ -61,4 +97,5 @@ PROCEDURES = {
     "expire_low_conf": expire_low_conf,
     "forget_by_provenance": forget_by_provenance,
     "provenance_plus_expire": provenance_plus_expire,
+    "agent_memory_guard": agent_memory_guard,
 }
