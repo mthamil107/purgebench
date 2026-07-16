@@ -6,13 +6,13 @@ authors:
   - family-names: Munirathinam
     given-names: Thamilvendhan
     # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- add your ORCID here
-version: 0.2.0
+version: 0.3.0
 date-released: "2026-07-13"
 doi: 10.5281/zenodo.21379140
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.21382515
-    description: "This version (v0.2 — adds running implementation + results)"
+    value: 10.5281/zenodo.21390639
+    description: "This version (v0.3 — expanded corpus + OWASP Agent Memory Guard)"
 license: Apache-2.0
 keywords:
   - LLM agents
