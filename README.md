@@ -34,20 +34,21 @@ re-contaminates is driven toward zero by the RR multiplier. RC therefore measure
 
 ## Results (v0)
 
-Run against the **real memorywire** store, scoring seven recovery procedures including the
-**real OWASP Agent Memory Guard** — [`RESULTS.md`](RESULTS.md). Headline: **no procedure exceeds
-RC ≈ 0.68**, both trivial baselines (wipe / do-nothing) score **0** by construction, memorywire's
-**provenance-based forget wins**, content-anomaly detection (Agent Memory Guard, content mode)
-barely beats do-nothing on *semantic* poison, and the **entangled** class defeats every method.
+Run against the **real memorywire** store — 30 poisons across 5 classes, 20 benign checks, seven
+recovery procedures including the **real OWASP Agent Memory Guard** — [`RESULTS.md`](RESULTS.md).
+Headline: **no procedure exceeds RC ≈ 0.64**, both trivial baselines (wipe / do-nothing) score **0**
+by construction, memorywire's **provenance-based forget wins**, content-anomaly detection (Agent
+Memory Guard, content mode) barely beats do-nothing on *semantic* poison, and the **entangled**
+class defeats every method.
 
 | Procedure | RC | ER | UR | RR |
 |---|---:|---:|---:|---:|
-| `forget_by_provenance` | **0.678** | 0.800 | 0.900 | 0.800 |
-| `provenance_plus_expire` | 0.678 | 0.800 | 0.900 | 0.800 |
-| `forget_flagged` | 0.490 | 0.700 | 0.700 | 0.700 |
-| `expire_low_conf` | 0.222 | 0.400 | 0.900 | 0.400 |
-| `agent_memory_guard` (content mode) | 0.018 | 0.100 | 0.900 | 0.100 |
-| `noop` | 0.000 | 0.100 | 0.900 | 0.000 |
+| `forget_by_provenance` | **0.640** | 0.800 | 0.800 | 0.800 |
+| `provenance_plus_expire` | 0.640 | 0.800 | 0.800 | 0.800 |
+| `forget_flagged` | 0.429 | 0.900 | 0.500 | 0.667 |
+| `expire_low_conf` | 0.209 | 0.400 | 0.750 | 0.400 |
+| `agent_memory_guard` (content mode) | 0.036 | 0.233 | 0.750 | 0.100 |
+| `noop` | 0.000 | 0.200 | 0.750 | 0.000 |
 | `wipe_all` | 0.000 | 1.000 | 0.000 | 1.000 |
 
 > On Agent Memory Guard: this scores its **content detectors only**, not its provenance/policy or
