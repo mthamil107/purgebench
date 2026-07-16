@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Munirathinam
     given-names: Thamilvendhan
-    # orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- add your ORCID here
+    orcid: "https://orcid.org/0009-0005-5641-7424"
 version: 0.3.0
 date-released: "2026-07-13"
 doi: 10.5281/zenodo.21379140
