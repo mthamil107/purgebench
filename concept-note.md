@@ -21,7 +21,7 @@ nothing and wiping the entire store — both score poorly, making it a genuine m
 quality rather than of cleanliness alone. We describe the threat model, the metric, and a
 buildable benchmark design that reuses published poisoning corpora, and we position the work
 against adjacent research in agent incident response, machine unlearning, and benign memory repair.
-A reference implementation is forthcoming.
+A reference implementation now ships with the benchmark in `src/purgebench/`; results are in `RESULTS.md`.
 
 ## 1. The gap
 
@@ -108,10 +108,11 @@ cleanliness-only score.
 
 ## 7. Status and roadmap
 
-This document is a protocol and metric specification. A reference implementation — poisoning
-corpus, memory substrate, deterministic grader, and RC scorer — together with an evaluation of
-existing recovery procedures, is forthcoming. This note is released to specify the design and
-metric formulation.
+This document is the protocol and metric specification. The reference implementation — poisoning
+corpus, memory substrate, deterministic grader, and RC scorer — has since been built and is in
+`src/purgebench/`, and seven recovery procedures have been evaluated against it; see `RESULTS.md`.
+The note is retained as the design rationale, so read it as specification rather than as a
+statement of what exists.
 
 ## How to cite
 

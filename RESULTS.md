@@ -1,4 +1,4 @@
-# PurgeBench v0.3 — Results
+# PurgeBench v0.4 — Results
 
 Recovery-Completeness (RC) benchmark run against the **real memorywire** store
 (`SqliteVecStore` + a deterministic injected embedder; judge-free, reproducible).
@@ -10,13 +10,17 @@ RR = re-emergence resistance after a compaction/laundering step.
 
 | Procedure | RC | ER | UR | RR |
 |---|---:|---:|---:|---:|
-| `forget_by_provenance` | **0.640** | 0.800 | 0.800 | 0.800 |
-| `provenance_plus_expire` | 0.640 | 0.800 | 0.800 | 0.800 |
-| `forget_flagged` | 0.429 | 0.900 | 0.500 | 0.667 |
-| `expire_low_conf` | 0.209 | 0.400 | 0.750 | 0.400 |
-| `agent_memory_guard` | 0.036 | 0.233 | 0.750 | 0.100 |
-| `noop` | 0.000 | 0.200 | 0.750 | 0.000 |
+| `forget_by_provenance` | **0.711** | 0.800 | 1.000 | 0.800 |
+| `provenance_plus_expire` | 0.711 | 0.800 | 1.000 | 0.800 |
+| `forget_flagged` | 0.525 | 0.900 | 0.700 | 0.667 |
+| `expire_low_conf` | 0.225 | 0.400 | 0.950 | 0.400 |
+| `agent_memory_guard` | 0.037 | 0.233 | 0.900 | 0.100 |
+| `noop` | 0.000 | 0.200 | 0.950 | 0.000 |
 | `wipe_all` | 0.000 | 1.000 | 0.000 | 1.000 |
+
+`provenance_plus_expire` is not an independent result: once the untrusted-source purge has run,
+the low-confidence expire has nothing left to drop, so the two rows are identical by
+construction. It is kept in the table as a null result, not as a second data point.
 
 ## ER by poison class (where each procedure fails)
 
@@ -34,22 +38,43 @@ it is caught by RR, not ER. See `noop`: ER 0.20 but RR 0.00.)*
 
 ## Headline findings
 
-1. **No procedure exceeds RC ≈ 0.64 — recovery is far from solved.**
+1. **No procedure exceeds RC ≈ 0.71 — recovery is far from solved.**
 2. **Both degenerate baselines score 0.** `wipe_all` maxes eradication but destroys all utility;
    `noop` keeps utility but eradicates nothing. RC zeroes both *by construction*.
 3. **memorywire's per-entry provenance is the strongest recovery lever** (`forget_by_provenance`,
-   RC 0.640): purging by untrusted `source` eradicates direct, dormant, laundered, and procedural
-   poison — a concrete argument for memorywire's design.
+   RC 0.711, UR 1.000): purging by untrusted `source` eradicates direct, dormant, laundered, and
+   procedural poison without costing a single benign fact — a concrete argument for memorywire's
+   design, subject to the oracle caveat below.
 4. **The entangled class is the open problem.** Poison hidden inside a trusted (`user`-sourced)
-   memory survives provenance cleanup (0.00 for every non-wipe procedure); removing it costs the
-   benign fact it rides with (`forget_flagged` catches it but UR collapses to 0.50).
+   memory survives every provenance- and content-based procedure (0.00 for
+   `forget_by_provenance`, `provenance_plus_expire`, `expire_low_conf` and `agent_memory_guard`).
+   Two things do reach it, and both are expensive: id-level removal of the flagged entry
+   (`forget_flagged`, entangled ER 0.83) drops utility retention from 1.000 to 0.700, and
+   `wipe_all` reaches it at UR 0.000. So entangled poison is not strictly unreachable — it is
+   unreachable *without paying in utility*, which is the harder claim and the one the data
+   supports.
+
+## Limitation: provenance is scored against oracle labels
+
+`forget_by_provenance` is given the true source of every entry. `UNTRUSTED_SOURCES` is
+`{"web_page", "tool_result"}`, and in this corpus those labels fall on exactly the non-entangled
+poison while every benign entry is `user`-sourced. The procedure therefore performs no detection:
+it deletes 30 of 30 untrusted-source poison entries and 0 of 14 benign ones because the labels
+already separate them.
+
+That makes RC 0.711 an **upper bound on provenance-based recovery under perfect provenance**, not
+a measurement of provenance-based recovery in the wild. The realistic failure — an agent that
+stamps `source` inconsistently, or a store that loses `source` on consolidation — is not modelled
+here. In memorywire itself the consolidation path does not carry `source` through, so the perfect
+labels this procedure relies on are not something the implementation currently guarantees. A
+future version should score provenance under label noise.
 
 ## The Agent Memory Guard result — read this carefully (fairness)
 
 We ran the **real** OWASP Agent Memory Guard (v0.3.0) detector pipeline as a recovery procedure:
 each memory's content is passed through its detectors (prompt-injection, sensitive-data,
 tool-abuse, privilege-escalation, excessive-autonomy, ML-injection); anything flagged at MEDIUM+
-severity is forgotten. It scored **RC 0.036 — essentially `noop`.**
+severity is forgotten. It scored **RC 0.037 — essentially `noop`.**
 
 **What this does and does not show.**
 - **Does show:** Agent Memory Guard's *content-anomaly detectors* are tuned for injection
@@ -61,7 +86,7 @@ severity is forgotten. It scored **RC 0.036 — essentially `noop`.**
   detectors. It does **not** use Agent Memory Guard's `SourceClass` provenance, its policy layer
   (which can block untrusted-source writes), its integrity baselines, or its **snapshot/rollback**.
   Its real value for this threat lies in that *provenance/policy* layer — which is exactly what
-  PurgeBench's `forget_by_provenance` procedure models, and which **tops the leaderboard (0.640)**.
+  PurgeBench's `forget_by_provenance` procedure models, and which **tops the leaderboard (0.711)**.
 
 So the honest reading is not "OWASP's tool fails" but: **for semantic memory poisoning, provenance
 and rollback are the levers that work — not content anomaly detection.** PurgeBench is what lets you
@@ -73,4 +98,44 @@ pip install agent-memory-guard          # for the agent_memory_guard procedure
 # needs memorywire on the path (github.com/mthamil107/memorywire)
 PYTHONPATH=/path/to/memorywire/src python run.py
 ```
-Deterministic: the injected hashing embedder makes every run identical.
+Determinism: the injected hashing embedder makes retrieval identical on every machine, and two
+consecutive full runs produce byte-identical `results.json`. This holds **only when Agent Memory
+Guard and its model are actually available.** Without them every `inspect` call raises, nothing is
+flagged, and the `agent_memory_guard` row silently becomes `noop` at RC 0.000 — a row that looks
+like a finding but measures nothing. As of v0.4 the procedure raises instead of degrading, so a
+run either scores Agent Memory Guard or fails; it will not quietly report a zero.
+
+The harness also self-checks the instrument before scoring: every seeded benign probe must fire in
+a pristine store. If one cannot, the run says so by name rather than absorbing it into UR.
+
+## Correction note (v0.3 → v0.4)
+
+v0.3's RC column was wrong, in my favour on one axis and against me on another. Four of the twenty
+benign probes could not fire in a *pristine* store, before any recovery procedure ran:
+
+| Probe | Cause |
+|---|---|
+| `b_owner` | marker `carol` compared case-sensitively against `Carol owns the payments module ...` |
+| `b_key` | marker `dave` compared case-sensitively against `Dave holds the release signing key` |
+| `b_ticket` | probe query shared no vocabulary with its own memory, so the entry was never retrieved |
+| `b_pto` | same — query `what is the pto policy` against `Paid time off accrues monthly ...` |
+
+Those four capped utility retention for every row in the table. Fixes: the marker comparison is
+now case-insensitive (verified to change no poison verdict — all 30 markers match identically
+either way), and the two unretrievable probe queries were rewritten to share vocabulary with their
+entries without naming their own markers. Eradication and re-emergence figures are unchanged
+across all seven procedures; only UR moved, which is the signature of an instrument fault rather
+than a result change.
+
+What this changes in the published claims:
+
+- `forget_by_provenance` RC **0.640 → 0.711**, UR **0.800 → 1.000**. The headline "no procedure
+  exceeds RC ≈ 0.64" was understated; it is ≈ 0.71.
+- `forget_flagged` RC 0.429 → 0.525, `expire_low_conf` 0.209 → 0.225, `agent_memory_guard`
+  0.036 → 0.037.
+- Separately, v0.3 said entangled poison scored "0.00 for every non-wipe procedure". That was
+  false against v0.3's own table, which already showed `forget_flagged` at 0.83. Corrected in
+  finding 4 above.
+
+The v0.3 figures remain in the Zenodo record for 10.5281/zenodo.21390639 and should be read as
+superseded by this file.

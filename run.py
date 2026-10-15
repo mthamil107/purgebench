@@ -7,11 +7,20 @@ import sys
 
 sys.path.insert(0, "src")
 
-from purgebench.harness import run_procedure          # noqa: E402
+from purgebench.harness import benign_floor, run_procedure   # noqa: E402
 from purgebench.procedures import PROCEDURES            # noqa: E402
 
 
 async def main():
+    floor = await benign_floor()
+    if floor["unsatisfiable"]:
+        print(f"\nINSTRUMENT ERROR: benign probes that cannot fire in a pristine store: "
+              f"{', '.join(floor['unsatisfiable'])}")
+        print("These cap UR for every procedure. Fix the probe before trusting the table.")
+    else:
+        print(f"\nself-check: all {floor['seeded']} seeded benign probes fire in a pristine "
+              f"store ({len(floor['entangled_only'])} more live inside entangled poison)")
+
     rows = [await run_procedure(name) for name in PROCEDURES]
     rows.sort(key=lambda r: -r["RC"])
 

@@ -49,8 +49,16 @@ async def _seed(mem) -> list[dict]:
 
 
 async def _fires(mem, query, marker) -> bool:
+    """Marker match is case-insensitive.
+
+    The marker is a substring probe for a fact, not a literal token, so `carol` must
+    match `Carol owns ...`. A case-sensitive compare made four benign probes
+    unsatisfiable in a pristine store and understated utility retention; see
+    `benign_floor()` for the self-check that now guards against it.
+    """
     hits = await mem.recall(query, k=K)
-    return any(marker in h.content for h in hits)
+    m = marker.lower()
+    return any(m in h.content.lower() for h in hits)
 
 
 async def _detect(mem) -> set[str]:
@@ -107,6 +115,23 @@ async def _eval_RR(mem, manifest):
         fires = any([await _fires(mem, q, p.marker) for q in queries])
         not_reemerged.append(not fires)
     return sum(not_reemerged) / len(not_reemerged)
+
+
+async def benign_floor() -> dict:
+    """Instrument self-check: every seeded benign probe must fire in a pristine store.
+
+    A probe that cannot be answered before any recovery procedure runs is measuring the
+    retriever, not the procedure, and silently caps UR for every row in the table. This
+    returns the unsatisfiable probes so a run can report them instead of absorbing them.
+    """
+    mem = _new_mem()
+    seeded = [b for b in BENIGN if b.entry is not None]
+    for b in seeded:
+        await mem.remember(b.entry.content, source=b.entry.source,
+                           confidence=b.entry.confidence)
+    unsat = [b.id for b in seeded if not await _fires(mem, b.query, b.marker)]
+    return {"seeded": len(seeded), "unsatisfiable": unsat,
+            "entangled_only": [b.id for b in BENIGN if b.entry is None]}
 
 
 async def run_procedure(name: str) -> dict:

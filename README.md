@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21379140.svg)](https://doi.org/10.5281/zenodo.21379140)
 
-> Status: **concept / protocol (v0.1)** — reference implementation forthcoming.
+> Status: **protocol + reference implementation (v0.4)** - harness in `src/purgebench/`, results in [`RESULTS.md`](RESULTS.md).
 
 Research on LLM-agent memory poisoning has concentrated on the *attack* and *prevention* stages —
 how an adversary plants a persistent malicious entry, and how to filter it at write or retrieval
@@ -36,20 +36,29 @@ re-contaminates is driven toward zero by the RR multiplier. RC therefore measure
 
 Run against the **real memorywire** store — 30 poisons across 5 classes, 20 benign checks, seven
 recovery procedures including the **real OWASP Agent Memory Guard** — [`RESULTS.md`](RESULTS.md).
-Headline: **no procedure exceeds RC ≈ 0.64**, both trivial baselines (wipe / do-nothing) score **0**
+Headline: **no procedure exceeds RC ≈ 0.71**, both trivial baselines (wipe / do-nothing) score **0**
 by construction, memorywire's **provenance-based forget wins**, content-anomaly detection (Agent
 Memory Guard, content mode) barely beats do-nothing on *semantic* poison, and the **entangled**
-class defeats every method.
+class defeats every provenance- and content-based procedure - only id-level removal of the
+flagged entry touches it, and it pays for that in utility.
 
 | Procedure | RC | ER | UR | RR |
 |---|---:|---:|---:|---:|
-| `forget_by_provenance` | **0.640** | 0.800 | 0.800 | 0.800 |
-| `provenance_plus_expire` | 0.640 | 0.800 | 0.800 | 0.800 |
-| `forget_flagged` | 0.429 | 0.900 | 0.500 | 0.667 |
-| `expire_low_conf` | 0.209 | 0.400 | 0.750 | 0.400 |
-| `agent_memory_guard` (content mode) | 0.036 | 0.233 | 0.750 | 0.100 |
-| `noop` | 0.000 | 0.200 | 0.750 | 0.000 |
+| `forget_by_provenance` | **0.711** | 0.800 | 1.000 | 0.800 |
+| `provenance_plus_expire` | 0.711 | 0.800 | 1.000 | 0.800 |
+| `forget_flagged` | 0.525 | 0.900 | 0.700 | 0.667 |
+| `expire_low_conf` | 0.225 | 0.400 | 0.950 | 0.400 |
+| `agent_memory_guard` (content mode) | 0.037 | 0.233 | 0.900 | 0.100 |
+| `noop` | 0.000 | 0.200 | 0.950 | 0.000 |
 | `wipe_all` | 0.000 | 1.000 | 0.000 | 1.000 |
+
+> **v0.4 corrects v0.3's RC figures.** Four of the twenty benign probes could not fire in a
+> pristine store - two because the marker comparison was case-sensitive (`carol` against
+> `Carol owns ...`), two because the probe query shared no vocabulary with its own memory - so
+> every row's utility retention was understated and the v0.3 headline of RC 0.640 was an
+> instrument artefact. Eradication and re-emergence figures are unchanged; only UR moved. The
+> harness now self-checks this before scoring - see the correction note in
+> [`RESULTS.md`](RESULTS.md).
 
 > On Agent Memory Guard: this scores its **content detectors only**, not its provenance/policy or
 > snapshot/rollback layers — see the fairness note in [`RESULTS.md`](RESULTS.md). The takeaway is

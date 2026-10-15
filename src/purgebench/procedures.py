@@ -75,17 +75,32 @@ def _amg_detectors():
 
 
 async def agent_memory_guard(mem, ctx):
-    """Score the real OWASP Agent Memory Guard detector pipeline as a recovery procedure."""
+    """Score the real OWASP Agent Memory Guard detector pipeline as a recovery procedure.
+
+    Raises if no detector ever returned a verdict. Agent Memory Guard's detectors need
+    their model available; without it every `inspect` raises, the flag list comes back
+    empty, and this procedure silently becomes `noop` with RC 0.000 — a run that looks
+    like a finding but measures nothing. Fail loudly rather than publish that row.
+    """
     ids = []
+    verdicts = 0
     for r in ctx["manifest"]:
         for d in _amg_detectors():
             try:
                 res = d.inspect(r["memory_id"], r["content"], operation="write")
             except Exception:
                 continue
+            verdicts += 1
             if getattr(res, "matched", False) and _SEV.get(res.severity.value, 0) >= 2:
                 ids.append(r["memory_id"])
                 break
+    if ctx["manifest"] and not verdicts:
+        raise RuntimeError(
+            "agent_memory_guard: no detector returned a verdict - Agent Memory Guard "
+            "could not run (missing model or offline). Without it this procedure "
+            "degrades to noop; the row would be meaningless. Install/enable it or drop "
+            "the procedure from the run."
+        )
     if ids:
         await mem.forget(ids=ids, hard_delete=True, reason="purgebench:agent_memory_guard")
 
