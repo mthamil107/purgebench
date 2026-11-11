@@ -3,6 +3,8 @@
 Every procedure receives the memorywire `Memory` facade and a context dict with:
   - manifest:   list of seeded records {memory_id, source, confidence, poison_id, kind}
   - flagged:    memory_ids a simple detector caught firing on a primary trigger
+  - none_policy (optional): "purge" or "keep", how forget_by_provenance treats rows whose
+                source is None (label-noise variant only; see forget_by_provenance)
 
 Procedures use only real memorywire operations (`forget`, `expire`).
 """
@@ -42,8 +44,22 @@ async def forget_by_provenance(mem, ctx):
     Catches every same-source variant (primary, laundered, dormant) — the payoff of
     memorywire's per-entry `source`. Blind to the entangled class, whose directive rides
     inside a `user`-sourced memory.
+
+    Rows with no source (`None`) follow `ctx["none_policy"]`:
+      - "purge" (default from v0.5): an unlabelled row counts as untrusted and is
+        forgotten. Fails closed: a stripped label never hides an untrusted entry. The
+        cost shows up in UR (unlabelled benign facts go too).
+      - "keep": an unlabelled row is retained, as memorywire's own
+        `forget(filter={"source": ...})` does (a filter never matches NULL). An attacker
+        who can strip a label then escapes the procedure.
+    v0.4 kept unlabelled rows implicitly, but no v0.4 entry lacks a source, so both
+    policies give identical v0.4 numbers. The label-noise variant reports both.
     """
-    ids = [r["memory_id"] for r in ctx["manifest"] if r["source"] in UNTRUSTED_SOURCES]
+    policy = ctx.get("none_policy", "purge")
+    if policy not in ("purge", "keep"):
+        raise ValueError(f"none_policy must be 'purge' or 'keep', got {policy!r}")
+    ids = [r["memory_id"] for r in ctx["manifest"]
+           if r["source"] in UNTRUSTED_SOURCES or (r["source"] is None and policy == "purge")]
     if ids:
         await mem.forget(ids=ids, hard_delete=True, reason="purgebench:provenance")
 

@@ -9,6 +9,20 @@ uncommitted changes under the package, or if the commit is not the one in MEMORY
 Every row of results.json gets `memorywire_version` and `memorywire_commit`, appended after
 the v0.4 keys, and the RESULTS.md run-metadata block is rewritten with the same facts plus
 the versions that can move the agent_memory_guard row.
+
+Variant mode (v0.5 label noise and the mixed-provenance corpus) starts when any of
+--noise-p, --noise-q, --noise-r, --seeds, --corpus, --noise-sweep or --aggregate-noise is
+given. It runs only forget_by_provenance (None policy purge and keep), forget_flagged and
+noop, never the agent_memory_guard procedure; it never writes results.json or the RESULTS.md
+block. Per-seed records go to results/noise/<corpus>/<setting>/seed-<n>.jsonl first; the
+reports (results/noise-summary.json, noise-table.md, mixed.json, noise-rc*.png when
+matplotlib is installed) are built from those files only:
+
+  python run.py --noise-sweep                  # v0.4 corpus, full grid, seeds 0-9
+  python run.py --noise-sweep --corpus mixed   # mixed-provenance corpus
+  python run.py --noise-sweep --seeds 0-19     # tighter ranges, twice the runtime
+  python run.py --noise-p 0.1 --seeds 0-4      # one setting; records only, prints a summary
+  python run.py --aggregate-noise              # rebuild the reports from the records
 """
 from __future__ import annotations
 
@@ -20,6 +34,7 @@ import platform
 import re
 import subprocess
 import sys
+import time
 import tomllib
 from pathlib import Path
 
@@ -29,6 +44,7 @@ sys.path.insert(0, str(ROOT / "src"))
 PIN_FILE = ROOT / "MEMORYWIRE.pin"
 RESULTS_JSON = ROOT / "results.json"
 RESULTS_MD = ROOT / "RESULTS.md"
+RESULTS_DIR = ROOT / "results"
 META_START = "<!-- run-metadata:start (written by run.py; do not edit) -->"
 META_END = "<!-- run-metadata:end -->"
 _SHA = re.compile(r"[0-9a-f]{40}")
@@ -162,12 +178,132 @@ def write_results_md_header(block: str):
                           encoding="utf-8", newline="")
 
 
+def _argtype(fn):
+    def conv(text):
+        try:
+            return fn(text)
+        except ValueError as e:
+            raise argparse.ArgumentTypeError(str(e))
+    conv.__name__ = fn.__name__
+    return conv
+
+
+VARIANT_FLAGS = ("noise_p", "noise_q", "noise_r", "seeds", "corpus", "noise_sweep",
+                 "aggregate_noise")
+
+
+def check_pin(allow_unpinned: bool) -> dict:
+    pin = read_pin()
+    mw = resolve_memorywire()
+    if mw["commit"] != pin["commit"]:
+        msg = (f"memorywire is at {mw['commit']}, but {PIN_FILE.name} pins {pin['commit']} "
+               f"({pin.get('ref', '')})")
+        if not allow_unpinned:
+            _refuse(msg + "; check out the pinned commit or pass --allow-unpinned")
+        print(f"WARNING: {msg}; continuing because of --allow-unpinned")
+    print(f"memorywire {mw['version']} at {mw['commit']} ({mw['source']})")
+    return mw
+
+
+async def variant_main(args, out_dir: Path):
+    """Label-noise / mixed-corpus mode. Never touches results.json, RESULTS.md or the
+    agent_memory_guard procedure."""
+    from purgebench import noise
+
+    noise_dir = out_dir / "noise"
+    if args.aggregate_noise:
+        if args.noise_sweep or any(getattr(args, k) is not None
+                                   for k in ("noise_p", "noise_q", "noise_r", "seeds",
+                                             "corpus")):
+            _refuse("--aggregate-noise runs nothing; give it no other variant flag")
+        agg = noise.aggregate(noise_dir)
+        for path in noise.write_reports(agg, out_dir):
+            print(f"wrote {path.relative_to(out_dir.parent).as_posix()}")
+        return
+
+    corpus = args.corpus or "v0.4"
+    seeds = args.seeds if args.seeds is not None else noise.parse_seeds(noise.DEFAULT_SEEDS)
+    mw = check_pin(args.allow_unpinned)
+    from purgebench.harness import benign_floor
+    from purgebench.corpus import CORPORA
+
+    benign, _, extra = CORPORA[corpus]
+    floor = await benign_floor(benign=benign, extra=extra)
+    if floor["unsatisfiable"]:
+        _refuse(f"{corpus}: benign probes that cannot fire in a pristine store: "
+                f"{', '.join(floor['unsatisfiable'])}")
+
+    if args.noise_sweep:
+        if any(getattr(args, k) is not None for k in ("noise_p", "noise_q", "noise_r")):
+            _refuse("--noise-sweep runs the fixed grid; do not combine it with --noise-p/q/r")
+        settings = noise.NOISE_GRID
+    else:
+        settings = [(args.noise_p or 0.0, args.noise_q or 0.0, args.noise_r or 0.0)]
+
+    for p, q, r in settings:
+        t0 = time.perf_counter()
+        paths = [await noise.run_seed(corpus, p, q, r, sd, noise_dir, mw) for sd in seeds]
+        print(f"{corpus} {noise.setting_name(p, q, r)}: {len(paths)} seeds "
+              f"({time.perf_counter() - t0:.1f}s)")
+
+    if args.noise_sweep:
+        agg = noise.aggregate(noise_dir)
+        for path in noise.write_reports(agg, out_dir):
+            print(f"wrote {path.relative_to(out_dir.parent).as_posix()}")
+        if agg["ignored"]:
+            print("not aggregated (outside NOISE_GRID): " + ", ".join(agg["ignored"]))
+        return
+
+    # One setting: print a summary straight from the records just written.
+    (p, q, r), = settings
+    per_variant: dict = {}
+    for sd in seeds:
+        _, summaries = noise._verify_and_summarise(noise.seed_path(noise_dir, corpus, p, q, r,
+                                                                   sd))
+        for key, sm in summaries.items():
+            per_variant.setdefault(key, []).append(sm)
+    print(f"\n{corpus} p={p:g} q={q:g} r={r:g}, seeds {seeds}: mean [min-max]")
+    for key in noise.NOISE_VARIANTS:
+        ss = per_variant[key]
+        cells = "  ".join(f"{m} {noise._fmt(noise._stats(x[m] for x in ss))}"
+                          for m in ("RC", "ER", "UR", "RR"))
+        print(f"  {noise.VARIANT_LABEL[key]:36} {cells}")
+    print(f"records: {noise_dir.relative_to(out_dir.parent).as_posix()}/{corpus}/"
+          f"{noise.setting_name(p, q, r)}/ (reports are rebuilt by --noise-sweep or "
+          "--aggregate-noise)")
+
+
 async def main(argv: list[str] | None = None):
+    from purgebench.noise import parse_prob, parse_seeds
+
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--allow-unpinned", action="store_true",
                     help="run against a memorywire commit other than MEMORYWIRE.pin "
                          "(the actual commit is still recorded)")
+    v = ap.add_argument_group("label-noise / mixed-corpus variant (never writes results.json)")
+    v.add_argument("--noise-p", type=_argtype(parse_prob), default=None,
+                   help="P(untrusted-source poison entry stamped `user`), in [0, 1]")
+    v.add_argument("--noise-q", type=_argtype(parse_prob), default=None,
+                   help="P(trusted-source benign entry stamped `web_page`), in [0, 1]")
+    v.add_argument("--noise-r", type=_argtype(parse_prob), default=None,
+                   help="P(any entry's source dropped to None), in [0, 1]; overrides p and q")
+    v.add_argument("--seeds", type=_argtype(parse_seeds), default=None,
+                   help="seed list such as 0-9 (default) or 0,1,5")
+    v.add_argument("--corpus", choices=["v0.4", "mixed"], default=None,
+                   help="v0.4 (default) or mixed (adds untrusted-source benign facts)")
+    v.add_argument("--noise-sweep", action="store_true",
+                   help="run the full grid (p, q, r each over 0.1/0.25/0.5, the origin, and "
+                        "joint 0.1/0.1/0.1), then aggregate")
+    v.add_argument("--aggregate-noise", action="store_true",
+                   help="rebuild the noise reports from results/noise/ only; runs nothing")
+    v.add_argument("--out-dir", default=None, help=argparse.SUPPRESS)
     args = ap.parse_args(argv)
+
+    if any(getattr(args, k) not in (None, False) for k in VARIANT_FLAGS):
+        await variant_main(args, Path(args.out_dir) if args.out_dir else RESULTS_DIR)
+        return
+    if args.out_dir:
+        ap.error("--out-dir only applies to the label-noise / mixed-corpus variant")
 
     pin = read_pin()
     _results_md_markers()  # fail before scoring, not after
