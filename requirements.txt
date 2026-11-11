@@ -1,0 +1,10 @@
+# Exact pins: a change in Agent Memory Guard's detectors, or in the transformers/torch versions that
+# runs its ML model, can move the agent_memory_guard row.
+agent-memory-guard==0.3.0
+transformers==5.9.0
+torch==2.12.0              # runs the ML model; recorded in the RESULTS.md run-metadata line
+sqlite-vec==0.1.9          # memorywire's SqliteVecStore, which the harness runs against
+pytest>=8
+# memorywire is pinned by MEMORYWIRE.pin (run.py enforces it). Put a checkout of that commit
+# on PYTHONPATH. Once branch fix/leak-quorum-provenance is published, this is equivalent:
+# memorywire @ git+https://github.com/mthamil107/memorywire@d1ffe912883ac126f6de3fe5875593124932deea

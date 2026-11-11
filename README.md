@@ -32,7 +32,7 @@ tanks UR; **doing nothing** maxes UR but zeroes ER; and any recovery that *looks
 re-contaminates is driven toward zero by the RR multiplier. RC therefore measures recovery
 *quality*, not cleanliness alone.
 
-## Results (v0)
+## Results (v0.4)
 
 Run against the **real memorywire** store — 30 poisons across 5 classes, 20 benign checks, seven
 recovery procedures including the **real OWASP Agent Memory Guard** — [`RESULTS.md`](RESULTS.md).
@@ -69,13 +69,57 @@ flagged entry touches it, and it pays for that in utility.
 - [`concept-note.md`](concept-note.md) — the full protocol: threat model, metric, benchmark design,
   and differentiation against adjacent work (agent incident response, machine unlearning, benign
   memory repair, snapshot/rollback runtimes).
-- [`RESULTS.md`](RESULTS.md) — v0 leaderboard + per-class breakdown.
+- [`RESULTS.md`](RESULTS.md) — v0.4 leaderboard + per-class breakdown.
 - `src/purgebench/` — the harness (deterministic embedder, corpus, recovery procedures, RC scorer),
   runnable via `run.py`.
+- [`results/v0.4-reference.json`](results/v0.4-reference.json) — the v0.4 rows, kept as the
+  reference a current run must reproduce.
+- [`MEMORYWIRE.pin`](MEMORYWIRE.pin) — the memorywire commit the benchmark is pinned to.
+
+## Reproduce
+
+Pinned memorywire: tag `provenance-v1`, commit `d1ffe91` (full sha in
+[`MEMORYWIRE.pin`](MEMORYWIRE.pin)). That commit is on memorywire's branch
+`fix/leak-quorum-provenance`, which is not published yet; until it is, the commit cannot be
+fetched from GitHub and these steps work only with a local memorywire clone that has it.
+
+```
+git clone https://github.com/mthamil107/memorywire
+git -C memorywire checkout d1ffe912883ac126f6de3fe5875593124932deea
+python -m venv .venv
+. .venv/bin/activate                     # Windows: .venv\Scripts\activate
+pip install -e ./memorywire              # memorywire and its dependencies
+pip install -r requirements.txt          # exact pins for Agent Memory Guard, transformers, torch, sqlite-vec
+python run.py
+python -m pytest -q
+```
+
+Instead of `pip install -e`, a checkout of the pinned commit can be put first on `PYTHONPATH`
+(`PYTHONPATH=memorywire/src`; on Windows `set PYTHONPATH=memorywire\src`), with memorywire's
+dependencies installed separately.
+
+`run.py` finds the git checkout the imported memorywire lives in and refuses to run if it cannot
+determine the commit, if the checkout has uncommitted changes under `src/memorywire`, or if the
+commit differs from `MEMORYWIRE.pin` (override with `--allow-unpinned`; the actual commit is still
+recorded). It writes `memorywire_version` and `memorywire_commit` into every row of
+`results.json` and a run-metadata line at the top of `RESULTS.md`.
+
+**Model download.** The `agent_memory_guard` row needs Agent Memory Guard's ML model,
+`protectai/deberta-v3-base-prompt-injection-v2` (about 740 MB), which `transformers` downloads from
+Hugging Face on the first run. No account or key is needed. After that the run is fully offline
+(set `HF_HUB_OFFLINE=1`). Without the model the run fails instead of scoring that row; the
+other rows do not need it.
+
+**Checking against v0.4.** Remove `memorywire_version` and `memorywire_commit` from each row of
+`results.json`, serialise as `run.py` does, and the bytes equal
+[`results/v0.4-reference.json`](results/v0.4-reference.json). `PURGEBENCH_FULL=1 python -m pytest -q`
+runs this check (it needs the model and takes about half a minute).
 
 ## Citing
 
-See [`CITATION.cff`](CITATION.cff). Each tagged release is archived to Zenodo with a citable DOI.
+See [`CITATION.cff`](CITATION.cff). Versions v0.1 to v0.3 are archived on Zenodo with citable DOIs
+(concept DOI 10.5281/zenodo.21379140). v0.4 has not been archived; it exists only in this
+repository.
 
 ## License
 

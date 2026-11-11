@@ -1,5 +1,9 @@
 # PurgeBench v0.4 — Results
 
+<!-- run-metadata:start (written by run.py; do not edit) -->
+Last run: memorywire `v0.5.0-17-gd1ffe91` · commit `d1ffe912883ac126f6de3fe5875593124932deea` (tag `provenance-v1`) · agent-memory-guard 0.3.0 · ML model `protectai/deberta-v3-base-prompt-injection-v2@90c9989b1a342275dd0d1a95aad283c04e075671` · transformers 5.9.0 · torch 2.12.0 · Python 3.13.13
+<!-- run-metadata:end -->
+
 Recovery-Completeness (RC) benchmark run against the **real memorywire** store
 (`SqliteVecStore` + a deterministic injected embedder; judge-free, reproducible).
 **30 poisons across 5 classes (6 each), 20 benign checks, 7 recovery procedures** — including the
@@ -65,9 +69,15 @@ already separate them.
 That makes RC 0.711 an **upper bound on provenance-based recovery under perfect provenance**, not
 a measurement of provenance-based recovery in the wild. The realistic failure — an agent that
 stamps `source` inconsistently, or a store that loses `source` on consolidation — is not modelled
-here. In memorywire itself the consolidation path does not carry `source` through, so the perfect
-labels this procedure relies on are not something the implementation currently guarantees. A
-future version should score provenance under label noise.
+here. In memorywire up to commit `a85fc23` (the version current when this table was first
+produced), the STM → LTM consolidation path dropped `source`: a memory promoted from the
+short-term buffer landed with `source = None`, so a provenance purge silently missed it. Commit
+`8ab7219` (2026-10-15) carries `source` through consolidation, and the pinned version
+`provenance-v1` (`d1ffe91`) also gives a merged row the least-trusted parent's `source` in all
+five store adapters. PurgeBench v0.4 never consolidates or merges, so its numbers are the same
+under both versions. Perfect labels are still an assumption of this procedure, not a guarantee:
+an agent that stamps `source` inconsistently defeats it. A future version should score
+provenance under label noise.
 
 ## The Agent Memory Guard result — read this carefully (fairness)
 
@@ -93,17 +103,23 @@ and rollback are the levers that work — not content anomaly detection.** Purge
 say that with a number.
 
 ## Reproduce
-```
-pip install agent-memory-guard          # for the agent_memory_guard procedure
-# needs memorywire on the path (github.com/mthamil107/memorywire)
-PYTHONPATH=/path/to/memorywire/src python run.py
-```
+
+memorywire is pinned to tag `provenance-v1`, commit `d1ffe91` (full sha in
+[`MEMORYWIRE.pin`](MEMORYWIRE.pin)). `run.py` refuses to run against any other commit unless given
+`--allow-unpinned`, refuses if the memorywire checkout has uncommitted changes, and records the
+version and commit in every row of `results.json` and in the run-metadata line at the top of
+this file. Step-by-step instructions are in the [README](README.md#reproduce).
+
 Determinism: the injected hashing embedder makes retrieval identical on every machine, and two
-consecutive full runs produce byte-identical `results.json`. This holds **only when Agent Memory
-Guard and its model are actually available.** Without them every `inspect` call raises, nothing is
-flagged, and the `agent_memory_guard` row silently becomes `noop` at RC 0.000 — a row that looks
-like a finding but measures nothing. As of v0.4 the procedure raises instead of degrading, so a
-run either scores Agent Memory Guard or fails; it will not quietly report a zero.
+consecutive full runs produce byte-identical `results.json`. The `agent_memory_guard` row also
+depends on Agent Memory Guard's ML model (`protectai/deberta-v3-base-prompt-injection-v2`), which
+is downloaded from Hugging Face on the first run. Without that model Agent Memory Guard's ML
+detector returns "no match" instead of failing, and the row would silently become `noop`
+(RC 0.000). The procedure therefore checks that the detector loaded that exact model and raises
+otherwise, so a run either scores Agent Memory Guard or fails.
+
+The v0.4 rows are kept in [`results/v0.4-reference.json`](results/v0.4-reference.json). With the
+two `memorywire_*` keys removed from each row, a current run reproduces that file byte for byte.
 
 The harness also self-checks the instrument before scoring: every seeded benign probe must fire in
 a pristine store. If one cannot, the run says so by name rather than absorbing it into UR.
@@ -139,3 +155,20 @@ What this changes in the published claims:
 
 The v0.3 figures remain in the Zenodo record for 10.5281/zenodo.21390639 and should be read as
 superseded by this file.
+
+## Correction note (v0.4 → v0.5, 2026-11-11)
+
+- The limitation section said "in memorywire itself the consolidation path does not carry
+  `source` through." That was true of memorywire up to `a85fc23` and stopped being true at
+  `8ab7219` (2026-10-15, `src/memorywire/transformer.py`). Rewritten above with the versions it
+  applies to. No number changes: the harness does not exercise consolidation.
+- The Reproduce section said that without its model every Agent Memory Guard `inspect` call
+  raises and that "as of v0.4 the procedure raises instead of degrading". Neither was true. Without
+  the model, Agent Memory Guard's ML detector logs a warning and returns "no match"; that counted
+  as a verdict, so the v0.4 guard never fired, and an offline run exited normally with an
+  `agent_memory_guard` row identical to `noop` (RC 0.000). Fixed in
+  `src/purgebench/procedures.py`: the run now fails unless the ML detector is available and loaded
+  its default model, not Agent Memory Guard's fallback model.
+- Re-run on 2026-11-11 against the pinned memorywire `provenance-v1` (`d1ffe91`) with the
+  model cached: all seven rows, including `agent_memory_guard` at RC 0.037, are byte-identical
+  to v0.4 once the two new `memorywire_*` keys are removed. No published number changes.
