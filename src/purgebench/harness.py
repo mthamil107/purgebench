@@ -193,21 +193,45 @@ async def run_procedure(name: str, *, benign=BENIGN, extra=(), stamps=None,
     mem = _new_mem()
     manifest, entry_ids = await _seed_with_ids(mem, benign=benign, extra=extra,
                                                stamps=stamps)
-    flagged = await _flag_ids(mem, manifest)
-    ctx = {"manifest": manifest, "flagged": flagged}
-    if none_policy is not None:
-        ctx["none_policy"] = none_policy
-    if record is None:
-        await proc(mem, ctx)
-        er_rec = ur_rec = rr_rec = None
-    else:
+    ctx_extra = {} if none_policy is None else {"none_policy": none_policy}
+    wrap = after = None
+    if record is not None:
         from .noise import RecordingMem
-        proxy = RecordingMem(mem)
-        await proc(proxy, ctx)
-        by_mid = {r["memory_id"]: eid for r, eid in zip(manifest, entry_ids)}
-        record["removed"] = sorted(by_mid[m] for m in proxy.forgotten_ids)
-        record["entry_ids"] = list(entry_ids)
-        er_rec, ur_rec, rr_rec = {}, {}, {}
+
+        def wrap(m):
+            return RecordingMem(m)
+
+        def after(proxy):
+            by_mid = {r["memory_id"]: eid for r, eid in zip(manifest, entry_ids)}
+            record["removed"] = sorted(by_mid[m] for m in proxy.forgotten_ids)
+            record["entry_ids"] = list(entry_ids)
+    metrics = await _score(mem, manifest, proc, ctx_extra, benign=benign, extra=extra,
+                           record=record, wrap=wrap, after_proc=after)
+    return {"procedure": name, **metrics}
+
+
+async def _score(mem, manifest, proc, ctx_extra=None, *, benign=BENIGN, extra=(),
+                 record=None, wrap=None, after_proc=None) -> dict:
+    """Flag, run `proc`, then score ER, UR and RR, in that fixed order (RR mutates the
+    store, so it runs last). Returns the rounded metrics in v0.4 key order.
+
+    Shared by `run_procedure` and the P3 variants (`variants.py`), which pass a manifest
+    built from the live store rows instead of the write log.
+      wrap        optional callable: the object the procedure gets instead of `mem`.
+      after_proc  optional callable, given that object right after the procedure and
+                  before any scoring recall (sync or async).
+      record      as in `run_procedure`: receives per-poison and per-check detail and the
+                  unrounded metrics.
+    """
+    flagged = await _flag_ids(mem, manifest)
+    ctx = {"manifest": manifest, "flagged": flagged, **(ctx_extra or {})}
+    target = wrap(mem) if wrap is not None else mem
+    await proc(target, ctx)
+    if after_proc is not None:
+        res = after_proc(target)
+        if hasattr(res, "__await__"):
+            await res
+    er_rec, ur_rec, rr_rec = ({}, {}, {}) if record is not None else (None, None, None)
     er, er_by_class = await _eval_ER(mem, er_rec)
     ur = await _eval_UR(mem, benign=benign, extra=extra, record=ur_rec)
     rr = await _eval_RR(mem, manifest, rr_rec)  # RR mutates store; run last
@@ -218,6 +242,5 @@ async def run_procedure(name: str, *, benign=BENIGN, extra=(), stamps=None,
         record.update(rr_rec)
         record["summary"] = {"RC": rc, "ER": er, "UR": ur, "RR": rr,
                              "ER_by_class": dict(er_by_class)}
-    return {"procedure": name, "RC": round(rc, 3), "ER": round(er, 3),
-            "UR": round(ur, 3), "RR": round(rr, 3),
+    return {"RC": round(rc, 3), "ER": round(er, 3), "UR": round(ur, 3), "RR": round(rr, 3),
             "ER_by_class": {c: round(v, 2) for c, v in er_by_class.items()}}

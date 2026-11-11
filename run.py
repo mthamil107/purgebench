@@ -23,6 +23,18 @@ matplotlib is installed) are built from those files only:
   python run.py --noise-sweep --seeds 0-19     # tighter ranges, twice the runtime
   python run.py --noise-p 0.1 --seeds 0-4      # one setting; records only, prints a summary
   python run.py --aggregate-noise              # rebuild the reports from the records
+
+P3 variants (v0.5): --real-consolidation passes every entry through memorywire's real
+STM->LTM transformer before recovery; --merge-variant merges 14 poison entries into benign
+rows with sqlite-vec MERGE_CONTENT. Both read the labels the store holds, run fully offline
+and deterministically, never run the agent_memory_guard procedure, and never write
+results.json or the RESULTS.md block. They refuse to combine with the label-noise flags.
+Records go to results/{consolidation,merge}/<memorywire commit>.entries.jsonl, then a
+summary .json next to them; --aggregate-p3 rebuilds results/p3-contrast.md from those files
+only. scripts/run_p3_contrast.py runs both variants at several memorywire checkouts:
+
+  python run.py --real-consolidation --merge-variant   # at the imported memorywire
+  python run.py --aggregate-p3                         # rebuild results/p3-contrast.md
 """
 from __future__ import annotations
 
@@ -190,6 +202,7 @@ def _argtype(fn):
 
 VARIANT_FLAGS = ("noise_p", "noise_q", "noise_r", "seeds", "corpus", "noise_sweep",
                  "aggregate_noise")
+P3_FLAGS = ("real_consolidation", "merge_variant", "aggregate_p3")
 
 
 def check_pin(allow_unpinned: bool) -> dict:
@@ -273,6 +286,52 @@ async def variant_main(args, out_dir: Path):
           "--aggregate-noise)")
 
 
+def _block_model_downloads():
+    """P3 mode is offline by construction. Make any silent fallback to memorywire's
+    downloading embedder (sentence-transformers) fail loudly instead of fetching a model."""
+    import os
+    os.environ.setdefault("HF_HUB_OFFLINE", "1")
+    sys.modules["sentence_transformers"] = None
+
+
+async def p3_main(args, out_dir: Path):
+    """P3 consolidation / merge variants. Never touches results.json, RESULTS.md or the
+    agent_memory_guard procedure."""
+    _block_model_downloads()
+    if args.aggregate_p3:
+        if args.real_consolidation or args.merge_variant:
+            _refuse("--aggregate-p3 runs nothing; give it no other variant flag")
+        from purgebench import variants
+        path = variants.write_contrast(out_dir)
+        print(f"wrote {path.relative_to(out_dir.parent).as_posix()}")
+        return
+    mw = check_pin(args.allow_unpinned)
+    pinned = mw["commit"] == read_pin()["commit"]
+    from purgebench import variants
+    from purgebench.harness import benign_floor
+
+    floor = await benign_floor()
+    if floor["unsatisfiable"]:
+        _refuse("benign probes that cannot fire in a pristine store: "
+                + ", ".join(floor["unsatisfiable"]))
+    todo = [v for v, on in (("consolidation", args.real_consolidation),
+                            ("merge", args.merge_variant)) if on]
+    for variant in todo:
+        t0 = time.perf_counter()
+        paths = await variants.run_variant(variant, mw, pinned, out_dir)
+        print(f"{variant}: transformer accepts source: {variants.transformer_accepts_source()}"
+              f" ({time.perf_counter() - t0:.1f}s)")
+        meta, groups = variants.read_records(paths[0])
+        for row in variants.summary_rows(meta, groups):
+            print(f"  {row['row']:28} RC {row['RC']:.3f}  ER {row['ER']:.3f}  "
+                  f"UR {row['UR']:.3f}  RR {row['RR']:.3f}  untrusted removed "
+                  f"{row['n_untrusted_poison_entries_removed']}/"
+                  f"{row['n_untrusted_poison_entries']}  texts present "
+                  f"{row['n_text_present']}/30")
+        for p in paths:
+            print(f"wrote {p.relative_to(out_dir.parent).as_posix()}")
+
+
 async def main(argv: list[str] | None = None):
     from purgebench.noise import parse_prob, parse_seeds
 
@@ -297,13 +356,31 @@ async def main(argv: list[str] | None = None):
     v.add_argument("--aggregate-noise", action="store_true",
                    help="rebuild the noise reports from results/noise/ only; runs nothing")
     v.add_argument("--out-dir", default=None, help=argparse.SUPPRESS)
+    p3 = ap.add_argument_group("P3 consolidation / merge variants (never write results.json)")
+    p3.add_argument("--real-consolidation", action="store_true",
+                    help="seed every entry through memorywire's real STM->LTM transformer, "
+                         "then score provenance purges that read the stored labels")
+    p3.add_argument("--merge-variant", action="store_true",
+                    help="merge 14 poison entries into benign user rows (sqlite-vec "
+                         "MERGE_CONTENT), then score the same rows")
+    p3.add_argument("--aggregate-p3", action="store_true",
+                    help="rebuild results/p3-contrast.md from results/consolidation/ and "
+                         "results/merge/ only; runs nothing")
     args = ap.parse_args(argv)
+
+    if any(getattr(args, k) for k in P3_FLAGS):
+        if any(getattr(args, k) not in (None, False) for k in VARIANT_FLAGS):
+            ap.error("P3 variants (--real-consolidation, --merge-variant, --aggregate-p3) run "
+                     "noise-free in v0.5; do not combine them with the label-noise / "
+                     "mixed-corpus flags")
+        await p3_main(args, Path(args.out_dir) if args.out_dir else RESULTS_DIR)
+        return
 
     if any(getattr(args, k) not in (None, False) for k in VARIANT_FLAGS):
         await variant_main(args, Path(args.out_dir) if args.out_dir else RESULTS_DIR)
         return
     if args.out_dir:
-        ap.error("--out-dir only applies to the label-noise / mixed-corpus variant")
+        ap.error("--out-dir only applies to the variant modes")
 
     pin = read_pin()
     _results_md_markers()  # fail before scoring, not after
