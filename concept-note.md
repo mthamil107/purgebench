@@ -3,6 +3,9 @@
 **Thamilvendhan Munirathinam** (Independent Researcher)
 Concept note / benchmark protocol — v0.1, July 2026
 
+This note is the v0.1 protocol text. The benchmark has moved on since; each version and its
+archive record are listed in [Versions](#versions).
+
 ---
 
 ## Abstract
@@ -114,10 +117,31 @@ corpus, memory substrate, deterministic grader, and RC scorer — has since been
 The note is retained as the design rationale, so read it as specification rather than as a
 statement of what exists.
 
+## Versions
+
+| Version | Date | DOI | What it covers | Status |
+|---|---|---|---|---|
+| all versions | — | [10.5281/zenodo.21379140](https://doi.org/10.5281/zenodo.21379140) (concept DOI) | Every archived version; resolves to the latest archived one (v0.3 as of 2026-11-11) | Stable: use this to cite PurgeBench in general |
+| v0.1 | 2026-07-15 | [10.5281/zenodo.21379141](https://doi.org/10.5281/zenodo.21379141) | This concept note and protocol; no implementation | Archived; superseded. Recorded in this repository's history (commit `8ca8e64`); author to confirm against Zenodo |
+| v0.2 | 2026-07-15 | [10.5281/zenodo.21382515](https://doi.org/10.5281/zenodo.21382515) | First running harness and results on the memorywire store | Archived; superseded (UR instrument fault, corrected in v0.4) |
+| v0.3 | 2026-07-16 | [10.5281/zenodo.21390639](https://doi.org/10.5281/zenodo.21390639) | Corpus ×3 (30 poisons, 20 benign checks); OWASP Agent Memory Guard as a procedure | Archived; RC figures superseded by the v0.3 → v0.4 correction note in `RESULTS.md` |
+| v0.4 | 2026-10-15 | none | UR instrument fix; oracle-label limitation stated | **Not archived**: git commit `f429505` and `results/v0.4-reference.json` only |
+| v0.5 | 2026-11-11 | none | Label-noise sweep, mixed-provenance corpus, recovery after real consolidation and merge, memorywire pin; v0.4 → v0.5 correction note | **Not yet published**: no DOI minted |
+
+Dates are when each version was recorded in this repository (the commits that added each DOI,
+`8ca8e64`, `f5f58c3` and `327a1df`, and the v0.4 and v0.5 work). Zenodo's own publication dates
+were not re-checked.
+
 ## How to cite
 
+To cite PurgeBench in general, use the concept DOI, which always resolves to the latest archived
+version:
+
 Munirathinam, T. (2026). *PurgeBench: A Protocol and Metric for Adversarial Memory-Poison Recovery
-in LLM Agents* (v0.1) [Concept note]. Zenodo. https://doi.org/10.5281/zenodo.21379140
+in LLM Agents* [Software and concept note]. Zenodo. https://doi.org/10.5281/zenodo.21379140
+
+To cite this protocol text as written (v0.1), use https://doi.org/10.5281/zenodo.21379141.
+Versions after v0.3 are not yet archived; cite the concept DOI with the version number and commit.
 
 ## References (indicative)
 

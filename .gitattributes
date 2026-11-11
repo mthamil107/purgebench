@@ -1,3 +1,5 @@
 *.json text eol=lf
 *.jsonl text eol=lf
 results/*.md text eol=lf
+*.cff text eol=lf
+*.md text eol=lf

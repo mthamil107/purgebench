@@ -1,18 +1,30 @@
 cff-version: 1.2.0
 title: "PurgeBench: A Protocol and Metric for Adversarial Memory-Poison Recovery in LLM Agents"
-message: "If you use this work, please cite it."
+message: "If you use this work, please cite it using the concept DOI, which resolves to the latest archived version. Version 0.5.0 is not yet archived; to cite it exactly, give the version and commit as well."
 type: software
 authors:
   - family-names: Munirathinam
     given-names: Thamilvendhan
     orcid: "https://orcid.org/0009-0005-5641-7424"
-version: 0.3.0
-date-released: "2026-07-13"
+version: 0.5.0
+# date of the v0.5 commit; set to the Zenodo publication date when v0.5 is published
+date-released: "2026-11-11"
 doi: 10.5281/zenodo.21379140
+repository-code: "https://github.com/mthamil107/purgebench"
 identifiers:
   - type: doi
+    value: 10.5281/zenodo.21379140
+    description: "Concept DOI: all versions; resolves to the latest archived version"
+  - type: doi
     value: 10.5281/zenodo.21390639
-    description: "This version (v0.3 — expanded corpus + OWASP Agent Memory Guard)"
+    description: "v0.3 (archived; RC figures superseded by the v0.3 to v0.4 correction note in RESULTS.md)"
+  - type: doi
+    value: 10.5281/zenodo.21382515
+    description: "v0.2 (archived)"
+  - type: doi
+    value: 10.5281/zenodo.21379141
+    description: "v0.1 (archived; concept note and protocol; recorded in repository history, author to confirm)"
+# v0.4 was never archived. v0.5 version DOI: add here when the Zenodo version is published. None exists yet.
 license: Apache-2.0
 keywords:
   - LLM agents
