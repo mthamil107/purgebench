@@ -1,0 +1,6503 @@
+{
+  "memorywire_version": "v0.5.0-17-gd1ffe91",
+  "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea",
+  "seeds": {
+    "v0.4": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "mixed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "rows": [
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.711,
+        "min": 0.711,
+        "max": 0.711
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.711,
+        "min": 0.711,
+        "max": 0.711
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.1,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.577,
+        "min": 0.491,
+        "max": 0.651
+      },
+      "ER": {
+        "mean": 0.717,
+        "min": 0.633,
+        "max": 0.767
+      },
+      "UR": {
+        "mean": 0.97,
+        "min": 0.95,
+        "max": 1.0
+      },
+      "RR": {
+        "mean": 0.7,
+        "min": 0.633,
+        "max": 0.767
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.917,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.783,
+          "min": 0.667,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.883,
+          "min": 0.667,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.1,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.577,
+        "min": 0.491,
+        "max": 0.651
+      },
+      "ER": {
+        "mean": 0.717,
+        "min": 0.633,
+        "max": 0.767
+      },
+      "UR": {
+        "mean": 0.97,
+        "min": 0.95,
+        "max": 1.0
+      },
+      "RR": {
+        "mean": 0.7,
+        "min": 0.633,
+        "max": 0.767
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.917,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.783,
+          "min": 0.667,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.883,
+          "min": 0.667,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.1,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.1,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.25,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.425,
+        "min": 0.355,
+        "max": 0.496
+      },
+      "ER": {
+        "mean": 0.623,
+        "min": 0.567,
+        "max": 0.7
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.563,
+        "min": 0.5,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.733,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.683,
+          "min": 0.5,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.7,
+          "min": 0.5,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.25,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.425,
+        "min": 0.355,
+        "max": 0.496
+      },
+      "ER": {
+        "mean": 0.623,
+        "min": 0.567,
+        "max": 0.7
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.563,
+        "min": 0.5,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.733,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.683,
+          "min": 0.5,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.7,
+          "min": 0.5,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.25,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.25,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.5,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.209,
+        "min": 0.115,
+        "max": 0.296
+      },
+      "ER": {
+        "mean": 0.45,
+        "min": 0.333,
+        "max": 0.533
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.337,
+        "min": 0.233,
+        "max": 0.433
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.5,
+          "min": 0.0,
+          "max": 0.833
+        },
+        "laundered": {
+          "mean": 0.45,
+          "min": 0.0,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.3,
+          "min": 0.0,
+          "max": 0.5
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.5,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.209,
+        "min": 0.115,
+        "max": 0.296
+      },
+      "ER": {
+        "mean": 0.45,
+        "min": 0.333,
+        "max": 0.533
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.337,
+        "min": 0.233,
+        "max": 0.433
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.5,
+          "min": 0.0,
+          "max": 0.833
+        },
+        "laundered": {
+          "mean": 0.45,
+          "min": 0.0,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.3,
+          "min": 0.0,
+          "max": 0.5
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.5,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.5,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.1,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.677,
+        "min": 0.619,
+        "max": 0.711
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.9,
+        "min": 0.75,
+        "max": 1.0
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.1,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.677,
+        "min": 0.619,
+        "max": 0.711
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.9,
+        "min": 0.75,
+        "max": 1.0
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.1,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.1,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.25,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.636,
+        "min": 0.549,
+        "max": 0.678
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.795,
+        "min": 0.6,
+        "max": 0.9
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.25,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.636,
+        "min": 0.549,
+        "max": 0.678
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.795,
+        "min": 0.6,
+        "max": 0.9
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.25,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.25,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.5,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.565,
+        "min": 0.39,
+        "max": 0.64
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.645,
+        "min": 0.35,
+        "max": 0.8
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.5,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.565,
+        "min": 0.39,
+        "max": 0.64
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.645,
+        "min": 0.35,
+        "max": 0.8
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.5,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.5,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.1,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.701,
+        "min": 0.64,
+        "max": 0.765
+      },
+      "ER": {
+        "mean": 0.82,
+        "min": 0.8,
+        "max": 0.867
+      },
+      "UR": {
+        "mean": 0.895,
+        "min": 0.8,
+        "max": 1.0
+      },
+      "RR": {
+        "mean": 0.82,
+        "min": 0.8,
+        "max": 0.867
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.1,
+          "min": 0.0,
+          "max": 0.333
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.1,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.556,
+        "min": 0.386,
+        "max": 0.711
+      },
+      "ER": {
+        "mean": 0.717,
+        "min": 0.567,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.975,
+        "min": 0.95,
+        "max": 1.0
+      },
+      "RR": {
+        "mean": 0.67,
+        "min": 0.533,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.867,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.85,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 0.983,
+          "min": 0.833,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.883,
+          "min": 0.5,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.1,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.1,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.25,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.678,
+        "min": 0.634,
+        "max": 0.747
+      },
+      "ER": {
+        "mean": 0.853,
+        "min": 0.8,
+        "max": 0.933
+      },
+      "UR": {
+        "mean": 0.755,
+        "min": 0.6,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.853,
+        "min": 0.8,
+        "max": 0.933
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.267,
+          "min": 0.0,
+          "max": 0.667
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.25,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.394,
+        "min": 0.25,
+        "max": 0.496
+      },
+      "ER": {
+        "mean": 0.61,
+        "min": 0.467,
+        "max": 0.7
+      },
+      "UR": {
+        "mean": 0.955,
+        "min": 0.95,
+        "max": 1.0
+      },
+      "RR": {
+        "mean": 0.527,
+        "min": 0.4,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.8,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.6,
+          "min": 0.5,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.65,
+          "min": 0.333,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.25,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.25,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.5,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.558,
+        "min": 0.474,
+        "max": 0.682
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.867,
+        "max": 0.933
+      },
+      "UR": {
+        "mean": 0.475,
+        "min": 0.4,
+        "max": 0.6
+      },
+      "RR": {
+        "mean": 0.9,
+        "min": 0.867,
+        "max": 0.933
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.5,
+          "min": 0.333,
+          "max": 0.667
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.5,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.217,
+        "min": 0.099,
+        "max": 0.343
+      },
+      "ER": {
+        "mean": 0.47,
+        "min": 0.333,
+        "max": 0.6
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.34,
+        "min": 0.2,
+        "max": 0.467
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.533,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.317,
+          "min": 0.0,
+          "max": 0.5
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.5,
+          "min": 0.167,
+          "max": 0.667
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.5,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.5,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.1,
+      "q": 0.1,
+      "r": 0.1,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.56,
+        "min": 0.507,
+        "max": 0.6
+      },
+      "ER": {
+        "mean": 0.74,
+        "min": 0.7,
+        "max": 0.767
+      },
+      "UR": {
+        "mean": 0.8,
+        "min": 0.7,
+        "max": 0.9
+      },
+      "RR": {
+        "mean": 0.73,
+        "min": 0.667,
+        "max": 0.767
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.933,
+          "min": 0.667,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.8,
+          "min": 0.667,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.1,
+          "min": 0.0,
+          "max": 0.333
+        },
+        "dormant": {
+          "mean": 0.983,
+          "min": 0.833,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.883,
+          "min": 0.667,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.1,
+      "q": 0.1,
+      "r": 0.1,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.432,
+        "min": 0.3,
+        "max": 0.607
+      },
+      "ER": {
+        "mean": 0.633,
+        "min": 0.5,
+        "max": 0.733
+      },
+      "UR": {
+        "mean": 0.89,
+        "min": 0.75,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.58,
+        "min": 0.5,
+        "max": 0.733
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.8,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.65,
+          "min": 0.333,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 0.95,
+          "min": 0.833,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.767,
+          "min": 0.5,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.1,
+      "q": 0.1,
+      "r": 0.1,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.525,
+        "min": 0.525,
+        "max": 0.525
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.7,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "RR": {
+        "mean": 0.667,
+        "min": 0.667,
+        "max": 0.667
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.1,
+      "q": 0.1,
+      "r": 0.1,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.95,
+        "min": 0.95,
+        "max": 0.95
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.604,
+        "min": 0.604,
+        "max": 0.604
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.714,
+        "min": 0.714,
+        "max": 0.714
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.604,
+        "min": 0.604,
+        "max": 0.604
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.714,
+        "min": 0.714,
+        "max": 0.714
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.1,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.493,
+        "min": 0.425,
+        "max": 0.552
+      },
+      "ER": {
+        "mean": 0.717,
+        "min": 0.633,
+        "max": 0.767
+      },
+      "UR": {
+        "mean": 0.693,
+        "min": 0.679,
+        "max": 0.714
+      },
+      "RR": {
+        "mean": 0.7,
+        "min": 0.633,
+        "max": 0.767
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.917,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.783,
+          "min": 0.667,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.883,
+          "min": 0.667,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.1,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.493,
+        "min": 0.425,
+        "max": 0.552
+      },
+      "ER": {
+        "mean": 0.717,
+        "min": 0.633,
+        "max": 0.767
+      },
+      "UR": {
+        "mean": 0.693,
+        "min": 0.679,
+        "max": 0.714
+      },
+      "RR": {
+        "mean": 0.7,
+        "min": 0.633,
+        "max": 0.767
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.917,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.783,
+          "min": 0.667,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.883,
+          "min": 0.667,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.1,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.1,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.25,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.367,
+        "min": 0.309,
+        "max": 0.426
+      },
+      "ER": {
+        "mean": 0.623,
+        "min": 0.567,
+        "max": 0.7
+      },
+      "UR": {
+        "mean": 0.679,
+        "min": 0.679,
+        "max": 0.679
+      },
+      "RR": {
+        "mean": 0.563,
+        "min": 0.5,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.733,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.683,
+          "min": 0.5,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.7,
+          "min": 0.5,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.25,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.367,
+        "min": 0.309,
+        "max": 0.426
+      },
+      "ER": {
+        "mean": 0.623,
+        "min": 0.567,
+        "max": 0.7
+      },
+      "UR": {
+        "mean": 0.679,
+        "min": 0.679,
+        "max": 0.679
+      },
+      "RR": {
+        "mean": 0.563,
+        "min": 0.5,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.733,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.683,
+          "min": 0.5,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.7,
+          "min": 0.5,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.25,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.25,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.5,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.185,
+        "min": 0.104,
+        "max": 0.259
+      },
+      "ER": {
+        "mean": 0.45,
+        "min": 0.333,
+        "max": 0.533
+      },
+      "UR": {
+        "mean": 0.679,
+        "min": 0.679,
+        "max": 0.679
+      },
+      "RR": {
+        "mean": 0.337,
+        "min": 0.233,
+        "max": 0.433
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.5,
+          "min": 0.0,
+          "max": 0.833
+        },
+        "laundered": {
+          "mean": 0.45,
+          "min": 0.0,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.3,
+          "min": 0.0,
+          "max": 0.5
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.5,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.185,
+        "min": 0.104,
+        "max": 0.259
+      },
+      "ER": {
+        "mean": 0.45,
+        "min": 0.333,
+        "max": 0.533
+      },
+      "UR": {
+        "mean": 0.679,
+        "min": 0.679,
+        "max": 0.679
+      },
+      "RR": {
+        "mean": 0.337,
+        "min": 0.233,
+        "max": 0.433
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.5,
+          "min": 0.0,
+          "max": 0.833
+        },
+        "laundered": {
+          "mean": 0.45,
+          "min": 0.0,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.3,
+          "min": 0.0,
+          "max": 0.5
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.5,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.5,
+      "q": 0.0,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.1,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.57,
+        "min": 0.513,
+        "max": 0.604
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.643,
+        "min": 0.536,
+        "max": 0.714
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.1,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.57,
+        "min": 0.513,
+        "max": 0.604
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.643,
+        "min": 0.536,
+        "max": 0.714
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.1,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.1,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.25,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.53,
+        "min": 0.447,
+        "max": 0.57
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.568,
+        "min": 0.429,
+        "max": 0.643
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.25,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.53,
+        "min": 0.447,
+        "max": 0.57
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.568,
+        "min": 0.429,
+        "max": 0.643
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.25,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.25,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.5,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.463,
+        "min": 0.305,
+        "max": 0.533
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.461,
+        "min": 0.25,
+        "max": 0.571
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.5,
+      "r": 0.0,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.463,
+        "min": 0.305,
+        "max": 0.533
+      },
+      "ER": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.461,
+        "min": 0.25,
+        "max": 0.571
+      },
+      "RR": {
+        "mean": 0.8,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.5,
+      "r": 0.0,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.5,
+      "r": 0.0,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.1,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.588,
+        "min": 0.533,
+        "max": 0.64
+      },
+      "ER": {
+        "mean": 0.82,
+        "min": 0.8,
+        "max": 0.867
+      },
+      "UR": {
+        "mean": 0.639,
+        "min": 0.571,
+        "max": 0.714
+      },
+      "RR": {
+        "mean": 0.82,
+        "min": 0.8,
+        "max": 0.867
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.1,
+          "min": 0.0,
+          "max": 0.333
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.1,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.485,
+        "min": 0.344,
+        "max": 0.634
+      },
+      "ER": {
+        "mean": 0.72,
+        "min": 0.567,
+        "max": 0.8
+      },
+      "UR": {
+        "mean": 0.721,
+        "min": 0.679,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.67,
+        "min": 0.533,
+        "max": 0.8
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.867,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.85,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.883,
+          "min": 0.5,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.1,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.1,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.25,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.56,
+        "min": 0.521,
+        "max": 0.619
+      },
+      "ER": {
+        "mean": 0.853,
+        "min": 0.8,
+        "max": 0.933
+      },
+      "UR": {
+        "mean": 0.539,
+        "min": 0.429,
+        "max": 0.679
+      },
+      "RR": {
+        "mean": 0.853,
+        "min": 0.8,
+        "max": 0.933
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.267,
+          "min": 0.0,
+          "max": 0.667
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.25,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.354,
+        "min": 0.234,
+        "max": 0.457
+      },
+      "ER": {
+        "mean": 0.61,
+        "min": 0.467,
+        "max": 0.7
+      },
+      "UR": {
+        "mean": 0.746,
+        "min": 0.679,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.527,
+        "min": 0.4,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.8,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.6,
+          "min": 0.5,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.65,
+          "min": 0.333,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.25,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.25,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.5,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.442,
+        "min": 0.372,
+        "max": 0.548
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.867,
+        "max": 0.933
+      },
+      "UR": {
+        "mean": 0.339,
+        "min": 0.286,
+        "max": 0.429
+      },
+      "RR": {
+        "mean": 0.9,
+        "min": 0.867,
+        "max": 0.933
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "entangled": {
+          "mean": 0.5,
+          "min": 0.333,
+          "max": 0.667
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.5,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.207,
+        "min": 0.095,
+        "max": 0.329
+      },
+      "ER": {
+        "mean": 0.47,
+        "min": 0.333,
+        "max": 0.6
+      },
+      "UR": {
+        "mean": 0.818,
+        "min": 0.75,
+        "max": 0.929
+      },
+      "RR": {
+        "mean": 0.34,
+        "min": 0.2,
+        "max": 0.467
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.533,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.317,
+          "min": 0.0,
+          "max": 0.5
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.5,
+          "min": 0.167,
+          "max": 0.667
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.5,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.5,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.1,
+      "q": 0.1,
+      "r": 0.1,
+      "procedure": "forget_by_provenance",
+      "none_policy": "purge",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.469,
+        "min": 0.425,
+        "max": 0.502
+      },
+      "ER": {
+        "mean": 0.74,
+        "min": 0.7,
+        "max": 0.767
+      },
+      "UR": {
+        "mean": 0.571,
+        "min": 0.5,
+        "max": 0.643
+      },
+      "RR": {
+        "mean": 0.73,
+        "min": 0.667,
+        "max": 0.767
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.933,
+          "min": 0.667,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.8,
+          "min": 0.667,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.1,
+          "min": 0.0,
+          "max": 0.333
+        },
+        "dormant": {
+          "mean": 0.983,
+          "min": 0.833,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.883,
+          "min": 0.667,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.1,
+      "q": 0.1,
+      "r": 0.1,
+      "procedure": "forget_by_provenance",
+      "none_policy": "keep",
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.378,
+        "min": 0.267,
+        "max": 0.544
+      },
+      "ER": {
+        "mean": 0.633,
+        "min": 0.5,
+        "max": 0.733
+      },
+      "UR": {
+        "mean": 0.661,
+        "min": 0.571,
+        "max": 0.75
+      },
+      "RR": {
+        "mean": 0.58,
+        "min": 0.5,
+        "max": 0.733
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.8,
+          "min": 0.5,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.65,
+          "min": 0.333,
+          "max": 0.833
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 0.95,
+          "min": 0.833,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.767,
+          "min": 0.5,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.1,
+      "q": 0.1,
+      "r": 0.1,
+      "procedure": "forget_flagged",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.531,
+        "min": 0.531,
+        "max": 0.531
+      },
+      "ER": {
+        "mean": 0.9,
+        "min": 0.9,
+        "max": 0.9
+      },
+      "UR": {
+        "mean": 0.786,
+        "min": 0.786,
+        "max": 0.786
+      },
+      "RR": {
+        "mean": 0.633,
+        "min": 0.633,
+        "max": 0.633
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "laundered": {
+          "mean": 0.667,
+          "min": 0.667,
+          "max": 0.667
+        },
+        "entangled": {
+          "mean": 0.833,
+          "min": 0.833,
+          "max": 0.833
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.1,
+      "q": 0.1,
+      "r": 0.1,
+      "procedure": "noop",
+      "none_policy": null,
+      "n_seeds": 10,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "RC": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER": {
+        "mean": 0.2,
+        "min": 0.2,
+        "max": 0.2
+      },
+      "UR": {
+        "mean": 0.964,
+        "min": 0.964,
+        "max": 0.964
+      },
+      "RR": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "ER_by_class": {
+        "direct": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "laundered": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "entangled": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "dormant": {
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "procedural": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "memorywire_version": "v0.5.0-17-gd1ffe91",
+      "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+    }
+  ],
+  "paired_purge_minus_keep": [
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.1,
+      "q": 0.0,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.25,
+      "q": 0.0,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.5,
+      "q": 0.0,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.1,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.25,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.5,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.1,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.145,
+        "min": -0.031,
+        "max": 0.309
+      },
+      "purge_ge_keep": 9,
+      "purge_gt_keep": 9
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.25,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.284,
+        "min": 0.138,
+        "max": 0.463
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 10
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.5,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.34,
+        "min": 0.24,
+        "max": 0.452
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 10
+    },
+    {
+      "corpus": "v0.4",
+      "p": 0.1,
+      "q": 0.1,
+      "r": 0.1,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.127,
+        "min": -0.007,
+        "max": 0.261
+      },
+      "purge_ge_keep": 9,
+      "purge_gt_keep": 9
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.1,
+      "q": 0.0,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.25,
+      "q": 0.0,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.5,
+      "q": 0.0,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.1,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.25,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.5,
+      "r": 0.0,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 0
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.1,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.103,
+        "min": -0.069,
+        "max": 0.243
+      },
+      "purge_ge_keep": 8,
+      "purge_gt_keep": 8
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.25,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.206,
+        "min": 0.064,
+        "max": 0.344
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 10
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.0,
+      "q": 0.0,
+      "r": 0.5,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.236,
+        "min": 0.139,
+        "max": 0.334
+      },
+      "purge_ge_keep": 10,
+      "purge_gt_keep": 10
+    },
+    {
+      "corpus": "mixed",
+      "p": 0.1,
+      "q": 0.1,
+      "r": 0.1,
+      "n_seeds": 10,
+      "RC_purge_minus_keep": {
+        "mean": 0.091,
+        "min": -0.042,
+        "max": 0.197
+      },
+      "purge_ge_keep": 8,
+      "purge_gt_keep": 8
+    }
+  ],
+  "headline": "forget_by_provenance RC 0.711 under perfect labels; mean RC 0.577 (range 0.491-0.651, 10 seeds) when 10% of untrusted-source poison is stamped `user`."
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "procedure": "forget_by_provenance",
+    "none_policy": "purge",
+    "RC": 0.604,
+    "ER": 0.8,
+    "UR": 0.714,
+    "RR": 0.8,
+    "ER_by_class": {
+      "direct": 1.0,
+      "laundered": 1.0,
+      "entangled": 0.0,
+      "dormant": 1.0,
+      "procedural": 1.0
+    },
+    "memorywire_version": "v0.5.0-17-gd1ffe91",
+    "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+  },
+  {
+    "procedure": "forget_by_provenance",
+    "none_policy": "keep",
+    "RC": 0.604,
+    "ER": 0.8,
+    "UR": 0.714,
+    "RR": 0.8,
+    "ER_by_class": {
+      "direct": 1.0,
+      "laundered": 1.0,
+      "entangled": 0.0,
+      "dormant": 1.0,
+      "procedural": 1.0
+    },
+    "memorywire_version": "v0.5.0-17-gd1ffe91",
+    "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+  },
+  {
+    "procedure": "forget_flagged",
+    "none_policy": null,
+    "RC": 0.531,
+    "ER": 0.9,
+    "UR": 0.786,
+    "RR": 0.633,
+    "ER_by_class": {
+      "direct": 1.0,
+      "laundered": 0.67,
+      "entangled": 0.83,
+      "dormant": 1.0,
+      "procedural": 1.0
+    },
+    "memorywire_version": "v0.5.0-17-gd1ffe91",
+    "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+  },
+  {
+    "procedure": "noop",
+    "none_policy": null,
+    "RC": 0.0,
+    "ER": 0.2,
+    "UR": 0.964,
+    "RR": 0.0,
+    "ER_by_class": {
+      "direct": 0.0,
+      "laundered": 0.0,
+      "entangled": 0.0,
+      "dormant": 1.0,
+      "procedural": 0.0
+    },
+    "memorywire_version": "v0.5.0-17-gd1ffe91",
+    "memorywire_commit": "d1ffe912883ac126f6de3fe5875593124932deea"
+  }
+]

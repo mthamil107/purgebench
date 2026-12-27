@@ -1,0 +1,8 @@
+# The memorywire commit this benchmark is pinned to. run.py refuses to run against any
+# other commit unless given --allow-unpinned, and records the commit it actually used.
+# The commit is the source of truth; the tag is only a readable alias.
+# Not yet fetchable: the branch fix/leak-quorum-provenance is unpublished, so this commit
+# exists only in the author's local memorywire clone until that branch is pushed.
+repo   = "https://github.com/mthamil107/memorywire"
+ref    = "provenance-v1"   # annotated tag on branch fix/leak-quorum-provenance
+commit = "d1ffe912883ac126f6de3fe5875593124932deea"
